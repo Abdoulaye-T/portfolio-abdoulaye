@@ -14,13 +14,17 @@ function App() {
   return (
     <div className="bg-bg text-ink min-h-screen transition-colors duration-300">
       <Navbar />
-      <Hero />
+      <main>
+        <Hero />
+        <Suspense fallback={null}>
+          <Services />
+          <About />
+          <Portfolio />
+          <Education />
+          <Contact />
+        </Suspense>
+      </main>
       <Suspense fallback={null}>
-        <Portfolio />
-        <About />
-        <Services />
-        <Education />
-        <Contact />
         <Footer />
       </Suspense>
     </div>

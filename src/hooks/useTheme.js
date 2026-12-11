@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 
 export default function useTheme() {
   const [theme, setTheme] = useState(() =>
-    localStorage.getItem('theme') || 'dark'
+    localStorage.getItem('theme') || 'light'
   );
 
   useEffect(() => {
@@ -13,6 +13,8 @@ export default function useTheme() {
     } else {
       root.classList.remove('dark');
     }
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    themeColor?.setAttribute('content', theme === 'dark' ? '#101B2D' : '#F5F7FA');
     localStorage.setItem('theme', theme);
   }, [theme]);
 
