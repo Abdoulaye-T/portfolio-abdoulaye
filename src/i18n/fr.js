@@ -72,7 +72,6 @@ export default {
           "Plateforme web dédiée à la promotion de projets à impact social et environnemental. Architecture React/Node.js et expérience utilisateur pensées pour donner de la visibilité à des initiatives durables.",
         stack: ["React", "Vite", "Node.js"],
         link: "https://pise.vercel.app/",
-        github: "#",
       },
       {
         id: 6,
@@ -105,8 +104,6 @@ export default {
         description:
           "Application mobile cross-platform de gestion de tontines : authentification sécurisée, API REST et synchronisation des données en temps réel, pensée pour un usage simple sur Android et iOS.",
         stack: ["React Native", "Node.js", "MySQL", "JWT"],
-        link: "https://github.com/tonprofil/app-mobile",
-        github: "https://github.com/tonprofil/app-mobile",
       },
       {
         id: 1,
@@ -129,8 +126,6 @@ export default {
         description:
           "Plateforme de gestion académique pour les établissements maliens : notes, emplois du temps et communication interne centralisés pour plus de transparence — plus de 500 utilisateurs actifs.",
         stack: ["Laravel", "MySQL", "Bootstrap", "PHP", "JavaScript"],
-        link: "https://github.com/tonprofil/e-uamsat",
-        github: "https://github.com/tonprofil/e-uamsat",
       },
       {
         id: 4,
@@ -152,7 +147,6 @@ export default {
         description:
           "Plateforme de blog personnelle en Laravel avec interface Blade et Tailwind CSS : gestion de contenu, base de données et tests unitaires — un projet pour explorer l'écosystème Laravel en profondeur.",
         stack: ["Laravel", "MySQL", "Tailwind", "PHP", "JavaScript"],
-        link: "#",
         github: "https://github.com/Abdoulaye-T/Blog.git",
       },
       {
@@ -164,21 +158,20 @@ export default {
         description:
           "Application de prise de rendez-vous pour un cabinet médical, avec téléconsultation intégrée et espace patient sécurisé pour gérer rendez-vous, informations et paramètres via un dashboard.",
         stack: ["Laravel", "MySQL", "Tailwind", "PHP", "JavaScript"],
-        link: "#",
         github: "https://github.com/habiiba7000/Espoir-SARL",
       },
     ],
   },
 
   about: {
-    eyebrow: "03 — À propos",
-    titleBefore: "Construire des produits qui ",
-    titleHighlight: "durent",
-    titleAfter: ", pas seulement des démos.",
+    eyebrow: "À propos",
+    titleBefore: "Dans mon ",
+    titleHighlight: "atelier",
+    titleAfter: ".",
     paragraphs: [
-      "Développeur web full stack basé à Bamako, avec plus de 3 ans d'expérience, je conçois et développe des solutions digitales fiables, performantes et pensées pour leurs utilisateurs. J'interviens sur l'ensemble du cycle de vie d'un projet : conception, développement, intégration et mise en production.",
-      "Mon parcours m'a amené à travailler sur des applications web métier, des sites professionnels, des solutions WordPress avancées et des modules ERP Odoo sur mesure — toujours avec la même exigence sur la qualité du code, la sécurité et la scalabilité.",
-    ],
+      "J’ai étudié le génie logiciel à Technolab-ISTA, à Bamako. Avec E-Uamsat, j’ai travaillé sur un problème que connaissait mon établissement : réunir les notes, les emplois du temps et les échanges dans une même application.",
+      "Sur mobile, je travaille avec React Native. Pour Tontine, cela me permet de développer les versions Android et iOS autour de la même API."
+],
     quote:
       "Du prototype à la production, j'accompagne mes clients et partenaires pour construire des solutions solides, claires et pérennes.",
     highlights: [
@@ -200,10 +193,10 @@ export default {
   },
 
   services: {
-    eyebrow: "04 — Services",
-    titleBefore: "Ce que je peux ",
-    titleHighlight: "construire",
-    titleAfter: " pour vous.",
+    eyebrow: "Services",
+    titleBefore: "Domaines d’",
+    titleHighlight: "intervention",
+    titleAfter: ".",
     subtitle:
       "J'accompagne les entreprises dans la conception, le développement et la maintenance de solutions digitales fiables et évolutives.",
     technologiesLabel: "Technologies",
@@ -278,9 +271,9 @@ export default {
   },
 
   education: {
-    eyebrow: "05 — Parcours",
-    titleBefore: "Une trajectoire tournée vers l'",
-    titleHighlight: "excellence",
+    eyebrow: "Parcours",
+    titleBefore: "Expérience et ",
+    titleHighlight: "formation",
     titleAfter: ".",
     tabEducation: "Formations",
     tabExperience: "Expériences",
@@ -380,14 +373,14 @@ export default {
   },
 
   contact: {
-    eyebrow: "06 — Contact",
-    titleBefore: "Travaillons ",
-    titleHighlight: "ensemble",
+    eyebrow: "Contact",
+    titleBefore: "Parlons de votre ",
+    titleHighlight: "projet",
     titleAfter: ".",
     lead: "Startup, PME ou grand groupe : je m'adapte à vos besoins et à votre budget. Parlons de votre projet.",
     infoItems: [
       { icon: "mail", label: "Email professionnel", value: "abdoulayet.dev@gmail.com", subtitle: "Réponse sous 24h", href: "mailto:abdoulayet.dev@gmail.com" },
-      { icon: "phone", label: "Téléphone", value: "+223 92 35 31 20", subtitle: "Lun–Ven, 9h–18h", href: "tel:+22392353129" },
+      { icon: "phone", label: "Téléphone", value: "+223 92 35 31 20", subtitle: "Lun–Ven, 9h–18h", href: "tel:+22392353120" },
       { icon: "map", label: "Localisation", value: "Bamako, Mali", subtitle: "Disponible à distance", href: "#" },
     ],
     availabilityText: "Disponible pour nouveaux projets — réponse garantie sous 24h",

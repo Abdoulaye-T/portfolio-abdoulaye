@@ -72,7 +72,6 @@ export default {
           "A web platform promoting projects with social and environmental impact. React/Node.js architecture and UX built to give real visibility to sustainable initiatives.",
         stack: ["React", "Vite", "Node.js"],
         link: "https://pise.vercel.app/",
-        github: "#",
       },
       {
         id: 6,
@@ -105,8 +104,6 @@ export default {
         description:
           "Cross-platform mobile app for managing rotating savings groups (tontines): secure authentication, REST API and real-time data sync, built for simple use on Android and iOS.",
         stack: ["React Native", "Node.js", "MySQL", "JWT"],
-        link: "https://github.com/tonprofil/app-mobile",
-        github: "https://github.com/tonprofil/app-mobile",
       },
       {
         id: 1,
@@ -129,8 +126,6 @@ export default {
         description:
           "Academic management platform for Malian institutions: grades, timetables and internal communication centralized for more transparency — 500+ active users.",
         stack: ["Laravel", "MySQL", "Bootstrap", "PHP", "JavaScript"],
-        link: "https://github.com/tonprofil/e-uamsat",
-        github: "https://github.com/tonprofil/e-uamsat",
       },
       {
         id: 4,
@@ -152,7 +147,6 @@ export default {
         description:
           "Personal blogging platform built with Laravel, Blade and Tailwind CSS: content management, database design and unit tests — a project to dig deeper into the Laravel ecosystem.",
         stack: ["Laravel", "MySQL", "Tailwind", "PHP", "JavaScript"],
-        link: "#",
         github: "https://github.com/Abdoulaye-T/Blog.git",
       },
       {
@@ -164,21 +158,20 @@ export default {
         description:
           "Appointment booking app for a medical clinic, with built-in teleconsultation and a secure patient dashboard for managing appointments, information and settings.",
         stack: ["Laravel", "MySQL", "Tailwind", "PHP", "JavaScript"],
-        link: "#",
         github: "https://github.com/habiiba7000/Espoir-SARL",
       },
     ],
   },
 
   about: {
-    eyebrow: "03 — About",
-    titleBefore: "Building products that ",
-    titleHighlight: "last",
-    titleAfter: ", not just demos.",
+    eyebrow: "About me",
+    titleBefore: "In my ",
+    titleHighlight: "workspace",
+    titleAfter: ".",
     paragraphs: [
-      "I'm a full-stack web developer based in Bamako with 3+ years of experience designing and building digital solutions that are reliable, performant, and built around real users. I work across the full project lifecycle: design, development, integration and production release.",
-      "My path has taken me through business web applications, professional websites, advanced WordPress builds and custom Odoo ERP modules — always with the same bar for code quality, security and scalability.",
-    ],
+      "I studied software engineering at Technolab-ISTA in Bamako. On E-Uamsat, I worked on a problem my school knew firsthand: bringing grades, timetables and internal messages into one application.",
+      "I use React Native for mobile development. For Tontine, this lets me build the Android and iOS versions around the same API."
+],
     quote:
       "From prototype to production, I help clients and partners build solutions that are solid, clear and built to last.",
     highlights: [
@@ -200,10 +193,10 @@ export default {
   },
 
   services: {
-    eyebrow: "04 — Services",
-    titleBefore: "What I can ",
-    titleHighlight: "build",
-    titleAfter: " for you.",
+    eyebrow: "Services",
+    titleBefore: "Areas of ",
+    titleHighlight: "practice",
+    titleAfter: ".",
     subtitle:
       "I help companies design, build and maintain reliable, scalable digital solutions.",
     technologiesLabel: "Technologies",
@@ -278,9 +271,9 @@ export default {
   },
 
   education: {
-    eyebrow: "05 — Journey",
-    titleBefore: "A path driven by ",
-    titleHighlight: "excellence",
+    eyebrow: "Background",
+    titleBefore: "Experience and ",
+    titleHighlight: "education",
     titleAfter: ".",
     tabEducation: "Education",
     tabExperience: "Experience",
@@ -380,14 +373,14 @@ export default {
   },
 
   contact: {
-    eyebrow: "06 — Contact",
-    titleBefore: "Let's work ",
-    titleHighlight: "together",
+    eyebrow: "Contact",
+    titleBefore: "Tell me about your ",
+    titleHighlight: "project",
     titleAfter: ".",
     lead: "Startup, SMB or large company: I adapt to your needs and your budget. Let's talk about your project.",
     infoItems: [
       { icon: "mail", label: "Professional email", value: "abdoulayet.dev@gmail.com", subtitle: "Reply within 24h", href: "mailto:abdoulayet.dev@gmail.com" },
-      { icon: "phone", label: "Phone", value: "+223 92 35 31 20", subtitle: "Mon–Fri, 9am–6pm", href: "tel:+22392353129" },
+      { icon: "phone", label: "Phone", value: "+223 92 35 31 20", subtitle: "Mon–Fri, 9am–6pm", href: "tel:+22392353120" },
       { icon: "map", label: "Location", value: "Bamako, Mali", subtitle: "Available remotely", href: "#" },
     ],
     availabilityText: "Available for new projects — guaranteed reply within 24h",

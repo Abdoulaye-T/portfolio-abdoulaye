@@ -4,10 +4,16 @@ import emailjs from '@emailjs/browser';
 import { Mail, Phone, MapPin, Send, Clock, CheckCircle, AlertCircle } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 
+const emailConfigured = Boolean(
+  import.meta.env.VITE_EMAILJS_PUBLIC_KEY &&
+  import.meta.env.VITE_EMAILJS_SERVICE_ID &&
+  import.meta.env.VITE_EMAILJS_TEMPLATE_ID
+);
+
 const infoIcons = { mail: Mail, phone: Phone, map: MapPin };
 
 export default function Contact() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const { eyebrow, titleBefore, titleHighlight, titleAfter, lead, infoItems, availabilityText, form, faqEyebrow, faq } = t.contact;
 
   const [formData, setFormData] = useState({
@@ -32,6 +38,13 @@ export default function Contact() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (!emailConfigured) {
+      const subject = form.subjects.find(option => option.value === formData.sujet)?.label;
+      const body = [formData.message, formData.name, formData.email, formData.company, formData.phone].filter(Boolean).join('\n\n');
+      const email = infoItems.find(item => item.icon === 'mail');
+      window.location.href = email.href + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      return;
+    }
     setLoading(true);
     setError(null);
 
@@ -94,8 +107,9 @@ export default function Contact() {
             <div className="space-y-6 border-t border-line pt-8">
               {infoItems.map((info, index) => {
                 const Icon = infoIcons[info.icon];
+                const Element = info.icon === 'map' ? 'div' : 'a';
                 return (
-                  <a key={index} href={info.href} className="flex items-center gap-4 group">
+                  <Element key={index} href={info.icon === 'map' ? undefined : info.href} className="flex items-center gap-4 group">
                     <div className="w-11 h-11 shrink-0 flex items-center justify-center border border-line rounded-full text-ink group-hover:border-gold group-hover:text-gold transition-colors duration-200">
                       <Icon size={17} />
                     </div>
@@ -104,7 +118,7 @@ export default function Contact() {
                       <p className="text-ink font-medium group-hover:text-gold transition-colors duration-200">{info.value}</p>
                       <p className="text-xs text-muted">{info.subtitle}</p>
                     </div>
-                  </a>
+                  </Element>
                 );
               })}
             </div>
@@ -142,16 +156,16 @@ export default function Contact() {
               <form className="space-y-8" onSubmit={handleSubmit}>
                 <div className="grid sm:grid-cols-2 gap-8">
                   <div>
-                    <label className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.nameLabel}</label>
+                    <label htmlFor="contact-name" className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.nameLabel}</label>
                     <input
-                      type="text" name="name" value={formData.name} onChange={handleChange}
+                      type="text" id="contact-name" name="name" value={formData.name} onChange={handleChange}
                       className={inputClasses} placeholder={form.namePlaceholder} required
                     />
                   </div>
                   <div>
-                    <label className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.emailLabel}</label>
+                    <label htmlFor="contact-email" className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.emailLabel}</label>
                     <input
-                      type="email" name="email" value={formData.email} onChange={handleChange}
+                      type="email" id="contact-email" name="email" value={formData.email} onChange={handleChange}
                       className={inputClasses} placeholder={form.emailPlaceholder} required
                     />
                   </div>
@@ -159,25 +173,25 @@ export default function Contact() {
 
                 <div className="grid sm:grid-cols-2 gap-8">
                   <div>
-                    <label className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.phoneLabel}</label>
+                    <label htmlFor="contact-phone" className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.phoneLabel}</label>
                     <input
-                      type="tel" name="phone" value={formData.phone} onChange={handleChange}
+                      type="tel" id="contact-phone" name="phone" value={formData.phone} onChange={handleChange}
                       className={inputClasses} placeholder={form.phonePlaceholder}
                     />
                   </div>
                   <div>
-                    <label className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.companyLabel}</label>
+                    <label htmlFor="contact-company" className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.companyLabel}</label>
                     <input
-                      type="text" name="company" value={formData.company} onChange={handleChange}
+                      type="text" id="contact-company" name="company" value={formData.company} onChange={handleChange}
                       className={inputClasses} placeholder={form.companyPlaceholder}
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.subjectLabel}</label>
+                  <label htmlFor="contact-sujet" className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.subjectLabel}</label>
                   <select
-                    name="sujet" value={formData.sujet} onChange={handleChange}
+                    id="contact-sujet" name="sujet" value={formData.sujet} onChange={handleChange}
                     className={`${inputClasses} appearance-none cursor-pointer`} required
                   >
                     <option value="" className="bg-bg">{form.subjectPlaceholder}</option>
@@ -190,9 +204,9 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.messageLabel}</label>
+                  <label htmlFor="contact-message" className="font-mono text-[11px] uppercase tracking-widest2 text-muted">{form.messageLabel}</label>
                   <textarea
-                    name="message" value={formData.message} onChange={handleChange} rows={4}
+                    id="contact-message" name="message" value={formData.message} onChange={handleChange} rows={4}
                     className={`${inputClasses} resize-none`}
                     placeholder={form.messagePlaceholder} required
                   />
@@ -224,7 +238,7 @@ export default function Contact() {
                   ) : (
                     <>
                       <Send size={17} />
-                      {form.submit}
+                      {emailConfigured ? form.submit : (lang === 'fr' ? 'Ouvrir dans ma messagerie' : 'Open in my email app')}
                     </>
                   )}
                 </motion.button>

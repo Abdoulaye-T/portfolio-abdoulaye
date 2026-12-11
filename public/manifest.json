@@ -4,13 +4,13 @@
   "description": "Portfolio professionnel d'Abdoulaye Traoré, Développeur Full Stack Web & Mobile.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0B0B0C",
-  "theme_color": "#0B0B0C",
+  "background_color": "#F5F7FA",
+  "theme_color": "#F5F7FA",
   "icons": [
     {
-      "src": "/vite.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "/at.png",
+      "sizes": "192x192",
+      "type": "image/png"
     }
   ]
 }

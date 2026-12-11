@@ -11,7 +11,7 @@ export default function Education() {
     educationItems, experienceItems,
   } = t.education;
 
-  const [activeTab, setActiveTab] = useState("education");
+  const [activeTab, setActiveTab] = useState("experience");
   const [selectedItem, setSelectedItem] = useState(null);
 
   const currentData = activeTab === "education" ? educationItems : experienceItems;
