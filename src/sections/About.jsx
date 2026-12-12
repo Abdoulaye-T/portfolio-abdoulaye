@@ -1,3 +1,4 @@
+import Reveal from '../components/Reveal';
 import { motion, AnimatePresence } from "framer-motion";
 import { Github, Linkedin } from "lucide-react";
 import { useState } from "react";
@@ -60,7 +61,7 @@ export default function About() {
     <section id="about" className="relative py-28 bg-bg text-ink overflow-hidden">
       <div className="max-w-editorial mx-auto px-6 lg:px-10">
 
-        <div className="bio-spread">
+        <Reveal className="bio-spread">
           <div className="bio-image">
             <img src={WorkImage} alt={lang === 'fr' ? 'Abdoulaye en train de développer à son bureau' : 'Abdoulaye coding at his desk'} loading="lazy"/>
           </div>
@@ -74,7 +75,7 @@ export default function About() {
               <a aria-label="LinkedIn" href="https://www.linkedin.com/in/abdoulaye-traore-73928924a/"><Linkedin size={18}/></a>
             </div>
           </div>
-        </div>
+        </Reveal>
         {/* Tech Stack */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}

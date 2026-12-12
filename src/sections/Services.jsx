@@ -1,3 +1,4 @@
+import Reveal from '../components/Reveal';
 import { useState } from 'react';
 import { ArrowUpRight, Plus, Minus } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
@@ -14,7 +15,7 @@ export default function Services() {
         <h2>{fr ? 'Ce que je ' : 'What I '}<em>{fr ? 'développe.' : 'build.'}</em></h2>
         <a href="#projects">{t.hero.ctaProjects}<ArrowUpRight size={16}/></a>
       </div>
-      <div className="service-list">
+      <Reveal className="service-list">
         {items.map((service, index) => {
           const open = openId === service.id;
           return (
@@ -35,7 +36,7 @@ export default function Services() {
             </article>
           );
         })}
-      </div>
+      </Reveal>
     </section>
   );
 }

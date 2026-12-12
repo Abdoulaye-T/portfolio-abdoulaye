@@ -21,25 +21,18 @@ export default {
   },
 
   hero: {
-    badge: "Available for new projects — Bamako, Mali",
     firstName: "Abdoulaye",
     lastName: "Traoré",
-    roles: [
-      "Full Stack Web Developer",
-      "Mobile Apps (React Native)",
-      "Advanced WordPress Solutions",
-      "Custom Odoo ERP",
-    ],
-    lead: "Full-Stack developer based in Bamako, I help startups, SMBs and agencies design reliable, fast web and mobile applications that are ready for production — from idea to deployment, with no compromise on code quality.",
-    ctaCv: "Download my resume",
+    role: "Full-stack web & mobile developer",
+    question: "Have an app in mind?",
+    lead: "I’ll build it with you and automate deployments on AWS.",
+    disciplines: ["Web applications", "Mobile development", "DevOps", "AWS Cloud", "WordPress", "ERP integration"],
+    pause: "Pause scrolling",
+    resume: "Resume scrolling",
+    social: "Find me on",
     ctaProjects: "See my work",
-    stats: [
-      { value: "3+", label: "Years of experience" },
-      { value: "8+", label: "Projects shipped" },
-    ],
+    ctaContact: "Get in touch",
     photoLocation: "Bamako, Mali",
-    photoYear: "2026",
-    scroll: "Scroll",
   },
 
   projects: {

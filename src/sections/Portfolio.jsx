@@ -1,3 +1,4 @@
+import Reveal from '../components/Reveal';
 import { useState } from 'react';
 import { ArrowUpRight, Plus } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
@@ -19,12 +20,12 @@ export default function Portfolio() {
   const projects = filter === 'Tous' ? (expanded ? all : all.slice(0, 3)) : all.filter(item => item.categoryKey === filter);
   return (
     <section id="projects" className="project-ledger">
-      <div className="ledger-head"><div>
+      <Reveal className="ledger-head"><div>
         <p className="field-label">{french ? 'Carnet de projets' : 'Project notebook'}</p>
         <h2>{french ? 'Travaux choisis' : 'Selected work'}<i>.</i></h2>
       </div><div className="filters">
         {categories.map(category => <button key={category.key} aria-pressed={filter === category.key} onClick={() => setFilter(category.key)}>{category.label}</button>)}
-      </div></div>
+      </div></Reveal>
       {projects.map(project => {
         const featuredIndex = selection.indexOf(project.id);
         return <details className="project-entry" key={project.id}>
